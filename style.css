@@ -269,6 +269,7 @@ html[data-theme="dark"] .sun-icon{display:none;}
 
 .hero-roles{margin-top:20px; font-size:clamp(17px,2vw,21px); color:var(--text-muted); font-weight:500;}
 .hero-roles b{color:var(--text); font-weight:600;}
+.hero-roles small{font-size:.82em;}
 .hero-tagline{margin-top:14px; max-width:480px; color:var(--text-muted); font-size:16.5px;}
 @media (max-width:900px){.hero-tagline{margin-left:auto; margin-right:auto;}}
 
@@ -364,16 +365,6 @@ html[data-theme="dark"] .sun-icon{display:none;}
 .skill-card:hover{border-color:var(--border-strong); box-shadow:var(--shadow-md); transform:translateY(-3px);}
 .skill-card h3{font-size:16px; font-weight:600; margin-bottom:20px; display:flex; align-items:center; gap:10px;}
 .skill-card h3 .ico{width:20px; height:20px; color:var(--accent);}
-.skill-row{margin-bottom:16px;}
-.skill-row:last-child{margin-bottom:0;}
-.skill-row .top{display:flex; justify-content:space-between; font-size:13.5px; margin-bottom:7px; color:var(--text-muted);}
-.skill-row .top span:first-child{color:var(--text); font-weight:500;}
-.bar-track{height:6px; border-radius:var(--radius-full); background:var(--bg-sunken); overflow:hidden;}
-.bar-fill{
-  height:100%; border-radius:var(--radius-full); width:0%;
-  background:linear-gradient(90deg,var(--accent),var(--accent-2));
-  transition:width 1.1s var(--ease);
-}
 .skill-card.other{grid-column:1 / -1;}
 .tag-cloud{display:flex; flex-wrap:wrap; gap:10px;}
 .tag{

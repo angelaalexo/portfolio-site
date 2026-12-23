@@ -130,20 +130,6 @@
   );
   document.querySelectorAll(".reveal").forEach((el) => revealObserver.observe(el));
 
-  /* ---------------- Animated skill bars (main page) ---------------- */
-  const barObserver = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.style.width = entry.target.dataset.level + "%";
-          barObserver.unobserve(entry.target);
-        }
-      });
-    },
-    { threshold: 0.4 }
-  );
-  document.querySelectorAll(".bar-fill").forEach((el) => barObserver.observe(el));
-
   /* ---------------- Animated counters (main page) ---------------- */
   const counterObserver = new IntersectionObserver(
     (entries) => {
